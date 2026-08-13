@@ -1,0 +1,12 @@
+{
+  "repository": "branch-census",
+  "title": "Branch Census",
+  "description": "Отчёт по локальным Git-веткам с датами последних коммитов и порогом неактивности.",
+  "topics": [
+    "git",
+    "nodejs",
+    "cli",
+    "developer-tools",
+    "repository"
+  ]
+}

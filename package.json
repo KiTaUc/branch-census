@@ -1,0 +1,13 @@
+{
+  "name": "branch-census",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "branch-census": "src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/index.mjs"
+  },
+  "license": "MIT"
+}
